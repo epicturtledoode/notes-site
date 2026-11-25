@@ -6,8 +6,15 @@ html, body {
     height: 100%;
 }
 
+@theme inline{
+    --color-purple: #5748B5;
+    --color-orange: #EE8019;
+    --color-black: #121212;
+}
+
 @layer components {
-    .box {
-        @apply p-4 m-4 bg-amber-200 border-2 border-red-700;
+    .icon {
+        @apply w-8 h-8;
     }
 }
+
