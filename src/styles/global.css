@@ -1,1 +1,13 @@
 @import "tailwindcss";
+
+html, body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+}
+
+@layer components {
+    .box {
+        @apply p-4 m-4 bg-amber-200 border-2 border-red-700;
+    }
+}
