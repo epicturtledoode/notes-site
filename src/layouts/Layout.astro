@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import Header from '../components/Header.astro';
 ---
 
 <!doctype html>
@@ -11,7 +12,13 @@ import '../styles/global.css';
 		<meta name="generator" content={Astro.generator} />
 		<title>Turtle's Notes</title>
 	</head>
-	<body class="bg-black text-white">
-		<slot />
+
+	<body class="bg-gray-950 text-white">
+		<div class="md:w-1/2 sm:w-full mx-auto flex flex-col p-6">
+			<Header />
+			<div class="bg-gray-900 p-4 mt-4 border-orange-500 border-2">
+				<slot />
+			</div>
+		</div>
 	</body>
 </html>
