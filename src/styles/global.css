@@ -10,6 +10,7 @@ html, body {
     --color-purple: #5748B5;
     --color-orange: #EE8019;
     --color-black: #121212;
+    --font-mono: var(--font-ibm-plex-mono), monospace;
 }
 
 @layer components {
