@@ -10,6 +10,11 @@ export default defineConfig({
   },
   fonts: [
     {provider: fontProviders.google(),
+      name: "Libre Baskerville",
+      cssVariable: "--font-baskerville",
+      styles: ["normal", "italic"] 
+    },
+    {provider: fontProviders.google(),
       name: "IBM Plex Mono",
       cssVariable: "--font-ibm-plex-mono",
       weights: [400,600], 
