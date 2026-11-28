@@ -5,7 +5,7 @@ html, body {
     margin: 0;
     width: 100%;
     height: 100%;
-    @apply text-gray-950 dark:text-white;
+    @apply text-gray-950 dark:text-white font-serif;
     
 }
 
@@ -13,7 +13,7 @@ html, body {
     --color-purple: #5748B5;
     --color-orange: #EE8019;
     --color-black: #121212;
-    --font-serif: var(--font-baskerville), serif;
+    --font-serif: var(--font-ibm-plex-serif), serif;
     --font-mono: var(--font-ibm-plex-mono), monospace;
 }
 

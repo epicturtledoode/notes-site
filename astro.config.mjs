@@ -10,8 +10,8 @@ export default defineConfig({
   },
   fonts: [
     {provider: fontProviders.google(),
-      name: "Libre Baskerville",
-      cssVariable: "--font-baskerville",
+      name: "IBM Plex Serif",
+      cssVariable: "--font-ibm-plex-serif",
       styles: ["normal", "italic"] 
     },
     {provider: fontProviders.google(),
