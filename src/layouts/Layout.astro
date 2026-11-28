@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import { Font } from "astro:assets";
 import Header from '../components/Header.astro';
+import Sidebar from '../components/Sidebar.astro';
 const { title } = Astro.props
 ---
 
@@ -15,20 +16,27 @@ const { title } = Astro.props
 		<Font cssVariable="--font-ibm-plex-mono" preload />
 		<Font cssVariable="--font-ibm-plex-serif" preload />
 		<title>{title}</title>
+
 		<script is:inline>
 			const theme = localStorage.getItem("theme")
 			if (theme === "dark" || (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
 				document.documentElement.classList.add("dark")
 			}
 		</script>
+
 	</head>
 
-	<body class="bg-orange-100 dark:bg-gray-950 ">
-		<div class="md:w-2/3 sm:w-full mx-auto flex flex-col p-6">
+	<body class="bg-orange-100 dark:bg-gray-950">
+		<div class="md:w-2/3 sm:w-full mx-auto py-4">		
+		
 			<Header />
-			<div class="p-4 mt-4 dark:bg-gray-900  border-white border">
+			<div class="flex mt-4">
+			<Sidebar />
+			<div class="ml-2 p-4 dark:bg-gray-900  border-white border">
 				<slot />
 			</div>
+			</div>
+
 		</div>
 	</body>
 </html>
