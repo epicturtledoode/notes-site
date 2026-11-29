@@ -32,6 +32,9 @@ html, body {
     .link {
         @apply text-accent/75 transition-all hover:text-accent hover:tracking-wider active:text-white;
     }
+    .nlink {
+        @apply block text-white/50 transition-all hover:pl-1 hover:text-white hover:bg-accent/50 hover:tracking-wider active:text-accent;
+    }
 }
 
 h1 {

@@ -1,9 +1,28 @@
-<div class="">
-    <p class="text-nowrap border-b mb-1">The SIDEBAR</p>
-    <ul class="font-mono">
-        <li><a href="" class="link">Link 1</a></li>
-        <li><a href="" class="link">Link 2</a></li>
-        <li><a href="" class="link">Link 3</a></li>
-        <li><a href="" class="link">Link 4</a></li>
-    </ul>
+---
+import NightIcon from '../components/NightIcon.astro';
+import DayIcon from '../components/DayIcon.astro';
+---
+
+<div class="flex flex-col">
+    <div class="bg-gray-800/75 p-1">
+        <p class="text-nowrap border-b border-dashed mb-1">Navigation</p>
+        <ul class="font-mono w-full">
+            <li><a href="" class="nlink">Link 1</a></li>
+            <li><a href="" class="nlink"> Link 2</a></li>
+            <li><a href="" class="nlink">Link 3</a></li>
+            <li><a href="" class="nlink">Link 4</a></li>
+        </ul>
+    </div>
+    <div class="bg-gray-800 mt-2 p-1">
+        <p class="text-nowrap border-b border-dashed mb-2">Theme</p>
+        <div class="flex flex-row">
+            <button class="pr-1 self-end cursor-pointer" id="theme-dark" type="button" aria-label="Dark theme">
+                <NightIcon/>
+            </button>
+            <button class="pr-1 self-end cursor-pointer" id="theme-dark" type="button" aria-label="Light theme">
+                <DayIcon/>
+            </button>
+
+        </div>
+    </div>
 </div>
