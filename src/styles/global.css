@@ -29,12 +29,11 @@ html, body {
     .icon {
         @apply w-8 h-8;
     }
+    .link {
+        @apply text-accent/75 transition-all hover:text-accent hover:tracking-wider active:text-white;
+    }
 }
 
 h1 {
     @apply text-2xl font-bold;
-}
-
-a {
-    @apply text-accent/75 transition-all hover:text-accent hover:tracking-wider;
 }
