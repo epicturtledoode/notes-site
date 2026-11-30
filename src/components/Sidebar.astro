@@ -4,25 +4,42 @@ import DayIcon from '../components/DayIcon.astro';
 ---
 
 <div class="flex flex-col">
-    <div class="bg-gray-800/75 p-1">
+    <div class="bg-gray-900/75 rounded p-1">
         <p class="text-nowrap border-b border-dashed mb-1">Navigation</p>
         <ul class="font-mono w-full">
             <li><a href="" class="nlink">Link 1</a></li>
-            <li><a href="" class="nlink"> Link 2</a></li>
+            <li><a href="" class="nlink">Link 2</a></li>
             <li><a href="" class="nlink">Link 3</a></li>
             <li><a href="" class="nlink">Link 4</a></li>
         </ul>
     </div>
-    <div class="bg-gray-800 mt-2 p-1">
+    <div class="bg-gray-900/75 rounded mt-2 p-1">
         <p class="text-nowrap border-b border-dashed mb-2">Theme</p>
         <div class="flex flex-row">
-            <button class="pr-1 self-end cursor-pointer" id="theme-dark" type="button" aria-label="Dark theme">
+            <button class="theme-button" data-theme="dark" type="button" aria-label="Dark theme">
                 <NightIcon/>
             </button>
-            <button class="pr-1 self-end cursor-pointer" id="theme-dark" type="button" aria-label="Light theme">
+            <button class="theme-button" data-theme="light" type="button" aria-label="Light theme">
                 <DayIcon/>
             </button>
 
         </div>
     </div>
 </div>
+
+<script>
+    const savedTheme = localStorage.getItem("theme");
+    document.documentElement.dataset.theme = savedTheme || window.matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light";
+
+    document.querySelectorAll<HTMLButtonElement>(".theme-button").forEach(button => {
+        button.addEventListener("click", () => {
+            const theme = button.dataset.theme;
+
+            if (!theme) return;
+
+            document.documentElement.dataset.theme = theme;
+            localStorage.setItem("theme", theme);
+            console.log(localStorage)
+        });
+    });
+</script>

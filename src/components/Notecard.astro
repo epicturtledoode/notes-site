@@ -3,7 +3,7 @@ import FolderIcon from '../components/FolderIcon.astro';
 const { name, file } = Astro.props
 ---
 <a href={file}>
-    <div class="flex gap-2 items-center-safe bg-amber-50 dark:bg-gray-900 border-2 border-accent p-2 font-mono transition-all hover:dark:bg-gray-800">
+    <div class="flex gap-2 items-center-safe bg-background2 rounded dark:bg-gray-900 border-2 border-accent p-2 font-mono transition-all hover:dark:bg-gray-800">
         <FolderIcon/>
         <h2>{name}</h2>
     </div>
