@@ -1,6 +1,5 @@
 ---
-import NightIcon from '../components/NightIcon.astro';
-import DayIcon from '../components/DayIcon.astro';
+const { slogan } = Astro.props
 ---
 
 <!-- Banner -->
@@ -16,6 +15,6 @@ import DayIcon from '../components/DayIcon.astro';
 </div>
 
 <div class="flex items-center gap-2 border-y-2 border-accent py-1 font-mono">
-    <p class="text-accent italic">My notes!</p>
+    <p class="text-accent italic">{slogan}</p>
 </div>
 
