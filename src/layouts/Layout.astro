@@ -16,23 +16,15 @@ const { title } = Astro.props
 		<Font cssVariable="--font-ibm-plex-mono" preload />
 		<Font cssVariable="--font-ibm-plex-serif" preload />
 		<title>{title}</title>
-
-		<script is:inline>
-			const theme = localStorage.getItem("theme")
-			if (theme === "dark" || (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-				document.documentElement.classList.add("dark")
-			}
-		</script>
-
 	</head>
 
-	<body class="bg-orange-100 dark:bg-gray-950 p-3">
+	<body class="b-background1 p-3">
 		<div class="md:w-2/3 sm:w-full mx-auto">		
 		
 			<Header />
 			<div class="flex mt-4">
 			<Sidebar />
-			<div class="ml-2 p-4 bg-background2 dark:bg-gray-900 rounded">
+			<div class="ml-2 p-4 bg-background2 rounded">
 				<slot />
 			</div>
 			</div>
