@@ -39,10 +39,10 @@ html, body {
         @apply w-8 h-8;
     }
     .link {
-        @apply text-accent/75 transition-all hover:text-accent hover:tracking-wider active:text-white;
+        @apply text-accent/75 transition-all hover:text-accent hover:tracking-wider active:text-contrast;
     }
     .nlink {
-        @apply block text-white/50 transition-all hover:text-white hover:bg-accent/50 hover:tracking-wider active:text-accent;
+        @apply block text-contrast/50 transition-all hover:text-contrast hover:bg-accent/50 hover:tracking-wider active:text-accent;
     }
     .theme-button {
         @apply pr-1 self-end cursor-pointer;

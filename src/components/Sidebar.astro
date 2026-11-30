@@ -4,7 +4,7 @@ import DayIcon from '../components/DayIcon.astro';
 ---
 
 <div class="flex flex-col">
-    <div class="bg-gray-900/75 rounded p-1">
+    <div class="bg-background2/75 rounded p-1">
         <p class="text-nowrap border-b border-dashed mb-1">Navigation</p>
         <ul class="font-mono w-full">
             <li><a href="" class="nlink">Link 1</a></li>
@@ -13,7 +13,7 @@ import DayIcon from '../components/DayIcon.astro';
             <li><a href="" class="nlink">Link 4</a></li>
         </ul>
     </div>
-    <div class="bg-gray-900/75 rounded mt-2 p-1">
+    <div class="bg-background2/75 rounded mt-2 p-1">
         <p class="text-nowrap border-b border-dashed mb-2">Theme</p>
         <div class="flex flex-row">
             <button class="theme-button" data-theme="dark" type="button" aria-label="Dark theme">
@@ -29,7 +29,10 @@ import DayIcon from '../components/DayIcon.astro';
 
 <script>
     const savedTheme = localStorage.getItem("theme");
-    document.documentElement.dataset.theme = savedTheme || window.matchMedia("(prefers-color-scheme:dark)").matches ? "dark" : "light";
+    const theme = savedTheme ?? (window.matchMedia("(prefers-color-scheme): dark").matches ? "dark" : "light");
+
+    document.documentElement.dataset.theme = theme;
+    document.documentElement.classList.toggle("dark", theme === "dark");
 
     document.querySelectorAll<HTMLButtonElement>(".theme-button").forEach(button => {
         button.addEventListener("click", () => {
@@ -39,7 +42,6 @@ import DayIcon from '../components/DayIcon.astro';
 
             document.documentElement.dataset.theme = theme;
             localStorage.setItem("theme", theme);
-            console.log(localStorage)
         });
     });
 </script>

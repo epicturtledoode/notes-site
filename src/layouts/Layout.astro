@@ -15,6 +15,10 @@ const { title,slogan } = Astro.props
 		<meta name="generator" content={Astro.generator} />
 		<Font cssVariable="--font-ibm-plex-mono" preload />
 		<Font cssVariable="--font-ibm-plex-serif" preload />
+		<script is:inline>
+			var theme = localStorage.getItem("theme");
+			document.documentElement.setAttribute("data-theme",theme)
+		</script>
 		<title>{title}</title>
 	</head>
 
