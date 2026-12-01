@@ -2,13 +2,26 @@
 import Layout from '../layouts/Layout.astro';
 ---
 <Layout title="Turtle's French Notes" slogan="This is all Canadian French because that's all I know">
-    <details open class="border-b border-dashed pb-3">
+    <details open class="pb-3 border-b border-dashed">
+        <summary>Grammar (Gr &lt;9)</summary>
+        <div class="border-l border-contrast/50 pl-2 ml-1">
+            <ul>
+                <li><a href="/notes" class="link">La Conjugation des Verbs ER, IR, et ER</a></li>
+                <li><a href="/notes" class="link">La Conjugation des Verbs Irregulairs</a></li>
+                <li><a href="/notes" class="link">Le Comparatif/Le Superlatif</a></li>
+                <li><a href="/notes" class="link">Le Futur Proche</a></li>
+            </ul>
+        </div>
+    </details>
+    <details open class="py-3 border-b border-dashed ">
         <summary>Grammar (Gr 9)</summary>
         <div class="border-l border-contrast/50 pl-2 ml-1">
             <ul>
-                <li><a href="/notes" class="link">Passé Composé (avoir)</a></li>
-                <li><a href="/notes" class="link">Passé Composé (être)</a></li>
+                <li><a href="/notes" class="link">Les Verbes Réfléchis</a></li>
+                <li><a href="/notes" class="link">Passé Composé</a></li>
                 <li><a href="/notes" class="link">Le Futur Simple</a></li>
+                <li><a href="/notes" class="link">Les Pronoms &lt;&lt;en&gt;&gt et &lt;&lt;y&gt;&gt;</a></li>
+                <li><a href="/notes" class="link">Direct and Indirect Pronouns</a></li>
             </ul>
         </div>
     </details>
@@ -17,7 +30,8 @@ import Layout from '../layouts/Layout.astro';
         <summary>Grammar (Gr 10)</summary>
             <div class="border-l border-contrast/50 pl-2 ml-1">
             <ul>
-                <li><a href="/notes" class="link">Le conditionnel</a></li>
+                <li><a href="/notes" class="link">L'Imparfait</a></li>
+                <li><a href="/notes" class="link">Le Conditionnel</a></li>
                 <li><a href="/notes" class="link">Le Subjonctif</a></li>
             </ul>
         </div>
