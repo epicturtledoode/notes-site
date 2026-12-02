@@ -47,6 +47,9 @@ html, body {
     .theme-button {
         @apply pr-1 self-end cursor-pointer;
     }
+    .tag {
+        @apply inline cursor-default ml-2 px-1 bg-accent rounded;
+    }
 }
 
 h1 {
