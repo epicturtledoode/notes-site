@@ -15,7 +15,8 @@ Fractional exponents are just roots.
 Can you try to come up with a general rule for fractional exponents using $a^{m/n} = ?$ Just try your best, but it's okay if you can't get it! I'll still reveal the answer
 The general equation is $a^{m/n}=\sqrt[n]{a^m}$.
 
->*Easier method that sometimes works*
+>## &gt; Easier method that sometimes works
+>
 >Sometimes you don't even need to do roots because you can simplify the fraction into a whole number: $3^{4/2}=3^{2/1}=9$
 
 ### Practice Problems: Root to Exponent 

@@ -52,12 +52,16 @@ html, body {
     }
 
     blockquote {
-        @apply bg-accent/50 border-l-2 pl-2 py-1;
+        @apply bg-background1/50 border-l-2 border-accent pl-3 my-2 py-2;
     }
 }
 
 h1 {
     @apply text-2xl font-bold;
+}
+
+h2 {
+    @apply underline;
 }
 
 h3 {
