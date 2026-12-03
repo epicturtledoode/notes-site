@@ -1,6 +1,21 @@
 ---
 import Layout from '../layouts/Layout.astro';
+
+const notes = Object.values(import.meta.glob("./notes/*.md", {
+    eager:true}));
 ---
+
 <Layout title="Turtle's Algebra Notes" slogan="Algebra is fun?">
-    d
+    <details open class="pb-3 border-b border-dashed">
+        <summary>Heading (Gr)</summary>
+        <div class="border-l border-contrast/50 pl-2 ml-1">
+            <ul> {
+                notes.map((i) => (
+                    <li>
+                        <a href={i.url} class="link">{i.frontmatter.title}</a>
+                    </li>
+                ))}
+            </ul>
+        </div>
+    </details>
 </Layout>
