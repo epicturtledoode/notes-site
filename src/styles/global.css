@@ -48,24 +48,24 @@ html, body {
         @apply pr-1 self-end cursor-pointer;
     }
     .tag {
-        @apply inline cursor-default ml-2 px-1 bg-accent rounded;
+        @apply text-sm cursor-default ml-2 px-1 bg-accent rounded font-extralight font-mono;
     }
 
     .answer {
-        @apply bg-accent text-accent rounded focus:bg-accent/25 focus:text-contrast px-1;
+        @apply bg-accent/90 text-accent rounded focus:bg-accent/25 focus:text-contrast px-1 cursor-pointer;
     }
 
     blockquote {
-        @apply bg-background1/50 border-l-2 border-accent pl-3 my-2 py-2;
+        @apply bg-background1/50 border-l-2 border-accent px-3 my-2 py-2;
     }
 }
 
 h1 {
-    @apply text-2xl font-bold;
+    @apply text-2xl font-bold pb-1;
 }
 
 h2 {
-    @apply underline;
+    @apply mb-2 border-b;
 }
 
 h3 {

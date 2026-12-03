@@ -23,13 +23,13 @@ const { title, slogan, filep } = Astro.props;
 		<title>{title}</title>
 	</head>
 
-	<body class="b-background1 p-3">
+	<body class="b-background1 pt-2">
 		<div class="md:w-2/3 sm:w-full mx-auto">		
 		
 			<Header slogan={slogan} filep={filep}/>
 			<div class="flex mt-4">
 			<Sidebar />
-			<div class="ml-2 p-4 bg-background2 rounded w-full">
+			<div class="ml-2 p-3 bg-background2 rounded w-full">
 				<slot />
 			</div>
 			</div>

@@ -3,7 +3,7 @@ layout: ../../layouts/Layout.astro
 title: Fractional Exponents
 slogan: Ya
 ---
-# Fractional Exponents
+# Fractional Exponents <span class="tag">exponents</span><span class="tag">radicals</span>
 Fractional exponents are just roots. 
 
 > $3^{1/2}=\sqrt{3}$ 
