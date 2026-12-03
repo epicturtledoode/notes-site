@@ -2,7 +2,11 @@
 import Layout from '../layouts/Layout.astro';
 
 const notes = Object.values(import.meta.glob("./notes/*.md", {
-    eager:true}));
+    eager:true})) as { 
+        url:string;
+        frontmatter: {
+            title: string;
+    };}[];
 ---
 
 <Layout title="Turtle's Algebra Notes" slogan="Algebra is fun?">

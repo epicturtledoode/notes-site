@@ -1,6 +1,7 @@
 ---
-title: Fractional Exponents
 layout: ../../layouts/Layout.astro
+title: Fractional Exponents
+slogan: Ya
 ---
 # Fractional Exponents
 Fractional exponents are just roots. 

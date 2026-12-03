@@ -50,8 +50,16 @@ html, body {
     .tag {
         @apply inline cursor-default ml-2 px-1 bg-accent rounded;
     }
+
+    blockquote {
+        @apply bg-accent/50 border-l-2 pl-2 py-1;
+    }
 }
 
 h1 {
     @apply text-2xl font-bold;
+}
+
+h3 {
+    @apply text-[1.2rem] font-semibold pt-2;
 }
