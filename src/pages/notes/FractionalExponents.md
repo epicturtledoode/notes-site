@@ -12,8 +12,8 @@ Fractional exponents are just roots.
 > 
 > $7^{5/4}=\sqrt[4] {7^5}$
 
-Can you try to come up with a general rule for fractional exponents using $a^{m/n} = ?$ Just try your best, but it's okay if you can't get it! I'll still reveal the answer
-The general equation is $a^{m/n}=\sqrt[n]{a^m}$.
+Can you try to come up with a general rule for fractional exponents using $a^{m/n} = ?$ Just try your best, but it's okay if you can't get it! I'll still reveal the answer.  
+The general equation is <button class="answer">$a^{m/n}=\sqrt[n]{a^m}$</button>.
 
 >## &gt; Easier method that sometimes works
 >

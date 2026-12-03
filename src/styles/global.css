@@ -51,6 +51,10 @@ html, body {
         @apply inline cursor-default ml-2 px-1 bg-accent rounded;
     }
 
+    .answer {
+        @apply bg-accent text-accent rounded focus:bg-accent/25 focus:text-contrast px-1;
+    }
+
     blockquote {
         @apply bg-background1/50 border-l-2 border-accent pl-3 my-2 py-2;
     }
