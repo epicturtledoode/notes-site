@@ -1,6 +1,6 @@
 ---
 import SearchIcon from '../components/SearchIcon.astro';
-const { slogan } = Astro.props
+const { slogan, filep } = Astro.props
 ---
 
 <!-- Banner -->
@@ -11,7 +11,8 @@ const { slogan } = Astro.props
     Turtle's Notes
 </h1>
 <p class="ml-auto font-mono">
-    / home
+    <a href={filep}>{filep} </a>
+    <a href="/">/ home</a>
 </p>
 </div>
 

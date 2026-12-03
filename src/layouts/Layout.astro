@@ -4,7 +4,7 @@ import { Font } from "astro:assets";
 import Header from '../components/Header.astro';
 import Sidebar from '../components/Sidebar.astro';
 import 'katex/dist/katex.min.css';
-const { title,slogan } = Astro.props
+const { title, slogan, filep } = Astro.props;
 ---
 
 <!doctype html>
@@ -26,7 +26,7 @@ const { title,slogan } = Astro.props
 	<body class="b-background1 p-3">
 		<div class="md:w-2/3 sm:w-full mx-auto">		
 		
-			<Header slogan={slogan}/>
+			<Header slogan={slogan} filep={filep}/>
 			<div class="flex mt-4">
 			<Sidebar />
 			<div class="ml-2 p-4 bg-background2 rounded w-full">
