@@ -15,12 +15,14 @@ import DayIcon from '../components/DayIcon.astro';
     </div>
     <div class="bg-background2/75 rounded mt-2 p-1">
         <p class="text-nowrap border-b border-dashed mb-2">Theme</p>
-        <div class="flex flex-row justify-between">
+        <div class="flex flex-row justify-evenly">
             <button class="theme-button" data-theme="dark" type="button" aria-label="Dark theme">
                 <NightIcon/>
             </button>
             <button class="theme-button" data-theme="light" type="button" aria-label="Light theme">
                 <DayIcon/>
+            </button>
+            <button class="theme-button bg-violet-600" data-theme="wack" type="button" title="Wacky theme!" aria-label="Wacky theme">
             </button>
 
         </div>

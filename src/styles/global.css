@@ -34,10 +34,14 @@ html, body {
     --contrast: var(--color-gray-950);
 }
 
+[data-theme="wack"] {
+    --accent: var(--color-violet-600);
+    --background1: var(--color-indigo-950);
+    --background2: var(--color-cyan-500);
+    --contrast: var(--color-yellow-50);
+}
+
 @layer components {
-    .icon {
-        @apply w-8 h-8;
-    }
     .link {
         @apply text-accent/75 transition-all hover:text-accent hover:tracking-wider active:text-contrast;
     }
@@ -45,7 +49,7 @@ html, body {
         @apply block text-contrast/50 transition-all hover:text-contrast hover:bg-accent/50 hover:tracking-wider active:text-accent;
     }
     .theme-button {
-        @apply pr-1 self-end cursor-pointer;
+        @apply w-5 h-5 cursor-pointer flex items-center;
     }
     .tag {
         @apply text-sm cursor-default ml-2 px-1 bg-accent rounded font-extralight font-mono;
