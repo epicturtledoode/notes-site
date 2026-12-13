@@ -30,7 +30,7 @@ import DayIcon from '../components/DayIcon.astro';
 </div>
 
 <script>
-    document.querySelectorAll<HTMLButtonElement>(".theme-button").forEach(button => {
+    document.querySelectorAll<HTMLButtonElement>("button[data-theme]").forEach(button => {
         button.addEventListener("click", () => {
             const theme = button.dataset.theme;
 

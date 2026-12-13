@@ -52,7 +52,7 @@ html, body {
     }
 
     .answer {
-        @apply bg-accent/90 text-accent rounded focus:bg-accent/25 focus:text-contrast px-1 cursor-pointer;
+        @apply bg-accent/90 text-accent select-none rounded focus:bg-accent/25 focus:text-contrast px-1 cursor-pointer;
     }
 
     blockquote {
