@@ -16,6 +16,7 @@ html, body {
     --color-background1: var(--background1);
     --color-background2: var(--background2);
     --color-contrast: var(--contrast);
+    --color-extra: var(--extra);
     --font-serif: var(--font-ibm-plex-serif), serif;
     --font-mono: var(--font-ibm-plex-mono), monospace;
 }
@@ -28,7 +29,7 @@ html, body {
 }
 
 [data-theme="light"] {
-    --accent: var(--color-green-600);
+    --accent: var(--color-emerald-600);
     --background1: var(--color-orange-100);
     --background2: var(--color-amber-50);
     --contrast: var(--color-gray-950);
@@ -39,6 +40,7 @@ html, body {
     --background1: var(--color-indigo-950);
     --background2: var(--color-cyan-500);
     --contrast: var(--color-yellow-50);
+    --extra: var(--color-orange-500);
 }
 
 @layer components {
@@ -47,12 +49,6 @@ html, body {
     }
     .nlink {
         @apply block text-contrast/50 transition-all hover:text-contrast hover:bg-accent/50 hover:tracking-wider active:text-accent;
-    }
-    .theme-button {
-        @apply w-5 h-5 cursor-pointer flex items-center;
-    }
-    .tag {
-        @apply text-sm cursor-default ml-2 px-1 bg-accent rounded font-extralight font-mono;
     }
 
     .answer {
@@ -65,7 +61,7 @@ html, body {
 }
 
 h1 {
-    @apply text-2xl font-bold pb-1;
+    @apply text-2xl font-bold pb-1 bg-background1/30 bg-clip-content;
 }
 
 h2 {
@@ -73,5 +69,5 @@ h2 {
 }
 
 h3 {
-    @apply text-[1.2rem] font-semibold pt-2;
+    @apply text-[1.2rem] font-semibold pt-2 bg-background1/20 bg-clip-content;
 }

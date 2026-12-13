@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig, fontProviders } from 'astro/config';
+import { unified } from '@astrojs/markdown-remark';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 
@@ -23,7 +24,9 @@ export default defineConfig({
     },
   ],
   markdown: {
+    processor: unified({
     remarkPlugins: [remarkMath],
     rehypePlugins: [rehypeKatex]
+    }),
   }
 });

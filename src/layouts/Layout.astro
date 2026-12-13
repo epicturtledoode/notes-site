@@ -4,7 +4,7 @@ import { Font } from "astro:assets";
 import Header from '../components/Header.astro';
 import Sidebar from '../components/Sidebar.astro';
 import 'katex/dist/katex.min.css';
-const { title, slogan, filep } = Astro.props;
+const { title, slogan, filep, sidebarOpen = true } = Astro.props;
 ---
 
 <!doctype html>
@@ -18,18 +18,26 @@ const { title, slogan, filep } = Astro.props;
 		<Font cssVariable="--font-ibm-plex-serif" preload />
 		<script is:inline>
 			var theme = localStorage.getItem("theme");
-			document.documentElement.setAttribute("data-theme",theme)
+			const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+			document.documentElement.dataset.theme = theme ?? (prefersDark ? "dark":"light");
 		</script>
 		<title>{title}</title>
 	</head>
 
 	<body class="b-background1 pt-2">
 		<div class="md:w-2/3 sm:w-full mx-auto">		
-		
 			<Header slogan={slogan} filep={filep}/>
-			<div class="flex mt-4">
-			<Sidebar />
-			<div class="ml-2 p-3 bg-background2 rounded w-full">
+
+			<div class="flex items-start mt-4">
+				<details open={sidebarOpen} class="group shrink-0">
+					<summary aria-label="Toggle sidebar" class="list-none cursor-pointer font-mono">
+						<span class="inline-block group-open:rotate-90 select-none">&gt;</span>
+						<span class="inline-block ml-2 text-1xl group-[&:not([open])]:hidden">Tools</span>
+					</summary>
+					<Sidebar />
+				</details>
+			
+			<div class="ml-2 p-3 bg-background2 rounded flex-1 min-w-0">
 				<slot />
 			</div>
 			</div>

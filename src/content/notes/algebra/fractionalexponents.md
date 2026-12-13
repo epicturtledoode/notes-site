@@ -1,8 +1,9 @@
 ---
-layout: ../../layouts/Layout.astro
 title: Fractional Exponents
-slogan: Ya
+heading: Exponents
+order: 1
 ---
+
 # Fractional Exponents <span class="tag">exponents</span><span class="tag">radicals</span>
 Fractional exponents are just roots. 
 

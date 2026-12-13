@@ -16,13 +16,13 @@ import DayIcon from '../components/DayIcon.astro';
     <div class="bg-background2/75 rounded mt-2 p-1">
         <p class="text-nowrap border-b border-dashed mb-2">Theme</p>
         <div class="flex flex-row justify-evenly">
-            <button class="theme-button" data-theme="dark" type="button" aria-label="Dark theme">
+            <button class="w-5 h-5 cursor-pointer flex items-center" data-theme="dark" type="button" aria-label="Dark theme">
                 <NightIcon/>
             </button>
-            <button class="theme-button" data-theme="light" type="button" aria-label="Light theme">
+            <button class="w-5 h-5 cursor-pointer flex items-center" data-theme="light" type="button" aria-label="Light theme">
                 <DayIcon/>
             </button>
-            <button class="theme-button bg-violet-600" data-theme="wack" type="button" title="Wacky theme!" aria-label="Wacky theme">
+            <button class="w-5 h-5 cursor-pointer flex items-center bg-violet-600" data-theme="wack" type="button" title="Wacky theme!" aria-label="Wacky theme">
             </button>
 
         </div>
@@ -30,12 +30,6 @@ import DayIcon from '../components/DayIcon.astro';
 </div>
 
 <script>
-    const savedTheme = localStorage.getItem("theme");
-    const theme = savedTheme ?? (window.matchMedia("(prefers-color-scheme): dark").matches ? "dark" : "light");
-
-    document.documentElement.dataset.theme = theme;
-    document.documentElement.classList.toggle("dark", theme === "dark");
-
     document.querySelectorAll<HTMLButtonElement>(".theme-button").forEach(button => {
         button.addEventListener("click", () => {
             const theme = button.dataset.theme;
