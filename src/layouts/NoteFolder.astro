@@ -1,8 +1,10 @@
 ---
 import { getCollection } from "astro:content";
-const { subject } = Astro.props;
+import Layout from '../layouts/Layout.astro';
 
-const notes = await getCollection("notes", (n) => n.id.startsWith(`${subject}/`));
+const { subject,slogan } = Astro.props;
+
+const notes = await getCollection("notes", (n) => n.id.startsWith(`${subject.toLowerCase()}/`));
 notes.sort((a, b) => a.data.order - b.data.order);
 
 const groups = new Map<string, typeof notes>();
@@ -12,6 +14,7 @@ for ( const note of notes ) {
 }
 ---
 
+<Layout title=`Turtle's ${subject} Notes` slogan={slogan} filep=`${subject.toLowerCase()}Folder`>
 {[...groups].map(([heading, items]) => (
     <details open class="py-3 border-b border-dashed first:pt-0 last:border-b-0">
         <summary>{heading}</summary>
@@ -27,3 +30,4 @@ for ( const note of notes ) {
         </div>
     </details>
 ))}
+</Layout>

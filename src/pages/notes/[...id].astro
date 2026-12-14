@@ -8,9 +8,9 @@ export async function getStaticPaths() {
 }
 
 const { note } = Astro.props;
-const { Content} = await render(note);
+const { Content } = await render(note);
 ---
 
-<Layout title={note.data.title} slogan={note.data.title} filep="AlgebraFolder" sidebarOpen={false}>
+<Layout title={note.data.title} slogan={note.data.title} sidebarOpen={false}>
     <Content />
 </Layout>
