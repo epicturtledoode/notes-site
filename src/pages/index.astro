@@ -5,14 +5,15 @@ import Notecard from '../components/Notecard.astro';
 
 <Layout title="Turtle's Notes" slogan="My collection of notes">
 	<h1>Welcome!</h1>
-	<p>hi. this is a PARAGRAPH. woah woah woah. I don't know if I like this font or not. I don't really think it fits my website.. it is pretty legible though</p>
-	<div class="grid md:grid-cols-2 sm:grid-cols-1 gap-2 mt-2">
+	<p>hi. this is my collection of high school notes. use the file directory thing at the top to navigate within the notes section of my site!</p>
+	<div class="grid md:grid-cols-2 sm:grid-cols-1 gap-2 mt-2 pb-4 border-b">
 	<Notecard name="Algebra Notes" file='/algebraFolder'/>
 	<Notecard name="French Notes" file='/frenchFolder'/>
 	<Notecard name="Biology Notes" file='/biologyFolder'/>
 	<Notecard name="Chemistry Notes" file='/chemistryFolder'/>
 	</div>
-	
 	<h3 class="pt-2">How to use: formatted like one of my notes</h3>
+	<h3>Answers</h3>
+	<p>Sometimes I'll present a problem and then give you the solution to the problem. The solution will be covered by a box like so: <button class="answer">hi</button>. You can click in it to reveal the answer, and you click out to hide it again.</p>
 	
 </Layout>

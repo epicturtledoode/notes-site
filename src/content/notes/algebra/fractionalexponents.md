@@ -2,6 +2,7 @@
 title: Fractional Exponents
 heading: Exponents
 order: 1
+subject: algebra
 ---
 
 # Fractional Exponents <span class="tag">exponents</span><span class="tag">radicals</span>

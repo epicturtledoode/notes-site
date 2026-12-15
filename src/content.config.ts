@@ -7,8 +7,8 @@ const notes = defineCollection({
     schema: z.object({ 
         title: z.string(),
         heading: z.string(),
+        subject: z.string(),
         order: z.number().default(0),
-        tag: z.string().optional(),
      })
 });
 

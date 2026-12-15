@@ -31,7 +31,7 @@ const { title, slogan, filep, sidebarOpen = true } = Astro.props;
 			<div class="flex items-start mt-4">
 				<details open={sidebarOpen} class="group shrink-0">
 					<summary aria-label="Toggle sidebar" class="list-none cursor-pointer font-mono">
-						<span class="inline-block group-open:rotate-90 select-none">&gt;</span>
+						<span class="inline-block group-open:rotate-90 select-none" title="Tools">&gt;</span>
 						<span class="inline-block ml-2 text-1xl group-[&:not([open])]:hidden">Tools</span>
 					</summary>
 					<Sidebar />
