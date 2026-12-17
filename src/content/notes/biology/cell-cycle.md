@@ -2,8 +2,10 @@
 title: The Cell Cycle
 heading: Cells (Gr 10)
 order: 1
+subject: biology
 ---
 
+# The Cell Cycle
 Like all living things, cells have a life cycle. The cell cycle is the series of stages a cell goes through as it grows, copies its DNA, and prepares to divide into two new cells. 
 - On average, the cell cycle takes about 20 minutes (but it depends on the type of cell)
 Eukaryotic cells follow an order of events called the Cell Cycle which is necessary for the passing on of genetic information. The cell Cycle has two main stages, interphase and mitosis. 

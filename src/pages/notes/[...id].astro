@@ -12,5 +12,7 @@ const { Content } = await render(note);
 ---
 
 <Layout title={note.data.title} slogan={note.data.title} sidebarOpen={false} filep=`${note.data.subject}Folder`>
+    <div class="note-content">
     <Content />
+    </div>
 </Layout>

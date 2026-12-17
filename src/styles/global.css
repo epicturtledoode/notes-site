@@ -51,18 +51,10 @@ html, body {
         @apply block text-contrast/50 transition-all hover:text-contrast hover:bg-accent/50 hover:tracking-wider active:text-accent;
     }
 
-    .answer {
-        @apply bg-accent/95 text-accent select-none rounded focus:bg-accent/25 focus:text-contrast px-1 cursor-pointer;
-    }
-
     .tag {
         @apply text-sm cursor-default ml-2 px-1 bg-accent rounded font-extralight font-mono;
     }
 
-    }
-
-    blockquote {
-        @apply bg-background1/50 border-l-2 border-accent px-3 my-2 py-2;
     }
 
 
@@ -70,10 +62,30 @@ h1 {
     @apply text-2xl font-bold pb-1 bg-background1/30 bg-clip-content;
 }
 
-h2 {
-    @apply mb-2 border-b;
-}
 
-h3 {
-    @apply text-[1.2rem] font-semibold pt-2 bg-background1/20 bg-clip-content;
+.note-content {
+    ul {
+        @apply list-disc pl-6 my-3 space-y-2;
+    }
+
+    h2 {
+        @apply mb-2 border-b;
+    }
+
+    h3 {
+        @apply text-[1.2rem] font-semibold pt-2 bg-background1/20 bg-clip-content;
+    }
+
+    .answer {
+        @apply bg-accent/95 text-accent select-none rounded focus:bg-accent/25 focus:text-contrast px-1 cursor-pointer;
+    }
+
+    blockquote {
+        @apply bg-background1/50 border-l-2 border-accent px-3 my-2 py-2;
+    }
+
+    .link {
+        @apply text-accent/75 transition-all hover:text-accent active:text-contrast;
+    }
+
 }
