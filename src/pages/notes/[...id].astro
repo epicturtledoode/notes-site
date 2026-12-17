@@ -1,5 +1,6 @@
 ---
 import { getCollection, render } from "astro:content";
+import UpIcon from '../../components/UpIcon.astro';
 import Layout from "../../layouts/Layout.astro";
 
 export async function getStaticPaths() {
@@ -15,4 +16,5 @@ const { Content } = await render(note);
     <div class="note-content">
     <Content />
     </div>
+    <button type="button" aria-label="Go to top" class="fixed bottom-5 right-5 rounded-full p-2 bg-background2 hover:bg-accent/50"><UpIcon /></button>
 </Layout>
