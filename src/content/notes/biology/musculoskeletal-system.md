@@ -1,10 +1,11 @@
 ---
 title: Musculokeletal System
 heading: Organ Systems (Gr 10)
-order: 1
+order: 2
 subject: biology
 ---
 
+# The musculoskeletal system
 The musculoskeletal system is made up of: 
 - All the bones (connective tissue)
 - Ligaments (connective tissue)

@@ -68,6 +68,10 @@ h1 {
         @apply list-disc pl-6 my-3 space-y-2;
     }
 
+    ol {
+        @apply list-decimal pl-6 my-3 space-y-2;
+    }
+
     h2 {
         @apply mb-2 border-b;
     }
