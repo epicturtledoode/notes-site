@@ -1,7 +1,7 @@
 ---
 title: Circulatory System
 heading: Organ Systems (Gr 10)
-order: 1
+order: 2
 subject: biology
 ---
 
@@ -51,6 +51,7 @@ An artery has three layers
 - Outer layer of tissue (connective tissue) 
 They need to be able to withstand a lot of pressure (especially the dorsal aorta) because the heart is pumping forcefully. Arteries can withstand this pressure because the walls are thick and elastic. 
 > Fun? Fact! 
+>
 > Arteries have very high blood pressure, so if you puncture one, a big gush of blood will spew out for each heartbeat instead of a constant stream. 
 
 ## Capillaries
@@ -89,3 +90,16 @@ The heart is made up of three types of tissue
 5. The **bicuspid valve will** open and allow the oxygenated blood to flow from the left atrium 
 to the **left ventricle**. The left ventricle is the biggest and most muscular chamber of the heart because it has to give enough push so that all the arteries have enough pressure
 6. The blood passes through the aorta and into the rest of the body
+
+### Blood pressure
+Blood will push against the walls of the vessel. This is blood pressure. 
+There are two measures of blood pressure:
+
+- Systole: pressure created when the heart contracts (pushes blood out)
+- Diastole: pressure created when heart relaxes (fills with blood)
+
+High diastole = plaque buildup = heart disease
+
+> Not so fun fact!
+>
+> Plaque buildup causes narrower blood vessels, which creates higher blood pressure which creates more plaque which creates narrower blood vessels and so on. 

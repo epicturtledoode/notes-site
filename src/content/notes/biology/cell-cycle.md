@@ -1,7 +1,7 @@
 ---
 title: The Cell Cycle - Interphase, Mitosis, Cytokinesis 
 heading: Cells (Gr 10)
-order: 1
+order: 2
 subject: biology
 ---
 

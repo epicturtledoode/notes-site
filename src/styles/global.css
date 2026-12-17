@@ -88,6 +88,10 @@ h1 {
         @apply bg-background1/50 border-l-2 border-accent px-3 my-2 py-2;
     }
 
+    img {
+        @apply items-center border border-accent;
+    }
+
     .link {
         @apply text-accent/75 transition-all hover:text-accent active:text-contrast;
     }

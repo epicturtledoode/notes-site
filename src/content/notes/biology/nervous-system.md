@@ -1,7 +1,7 @@
 ---
 title: Nervous System
 heading: Organ Systems (Gr 10)
-order: 3
+order: 4
 subject: biology
 ---
 
@@ -44,6 +44,7 @@ Nerves allow for a two way flow of information but each neuron is only transmits
 
 Electrical signal called action potential
 
+![Neuron diagram](https://post.healthline.com/wp-content/uploads/2022/01/1932990_An-Easy-Guide-To-Neurons-01.jpg)
 
 **Reflex arc**
 The spinal cord also acts as a shortcut for reflexes. Reflexes are actions that do not need conscious thought or the brain even though they involve the skeletal muscle
@@ -52,3 +53,12 @@ The spinal cord also acts as a shortcut for reflexes. Reflexes are actions that 
 - The central nervous system is protected by the skull and the spinal column
 - The peripheral nervous system doesn't have protection because it can heal itself
 - The brain and the spinal cord are surrounded by cerebrospinal fluid. It acts like a cushion
+
+### Diseases and Injuries of the Nervous System
+**Multiple sclerosis** is an autoimmune disease that destroy the myelin that surrounds the neurons in the central nervous system
+- The speed of signaling slows down greatly without myelin. The signals have to travel down the whole neuron instead of jumping from node to node.  
+
+**Physical traumas** (such as a fall) can cause damage to the spinal cord which could result in paralysis
+
+**Concussions** are when the brain hits the skull which can cause it to swell or even hemorrhage and can permanently damage the brain  
+
