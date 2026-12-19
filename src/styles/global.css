@@ -48,7 +48,7 @@ html, body {
         @apply text-accent/75 transition-all hover:text-accent hover:tracking-wider active:text-contrast;
     }
     .nlink {
-        @apply block text-contrast/50 transition-all hover:text-contrast hover:bg-accent/50 hover:tracking-wider active:text-accent;
+        @apply block text-contrast/50 transition-all hover:text-contrast hover:bg-accent/75 hover:tracking-wider active:text-accent;
     }
 
     .tag {

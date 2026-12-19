@@ -12,9 +12,16 @@ const { note } = Astro.props;
 const { Content } = await render(note);
 ---
 
-<Layout title={note.data.title} slogan={note.data.title} sidebarOpen={false} filep=`${note.data.subject}Folder`>
+<Layout title={note.data.title} tagline={note.data.title} sidebarOpen={false} filep=`${note.data.subject}Folder` infobarOpen={true}>
     <div class="note-content">
     <Content />
     </div>
-    <button type="button" aria-label="Go to top" class="fixed bottom-5 right-5 rounded-full p-2 bg-background2 hover:bg-accent/50"><UpIcon /></button>
+    <button type="button" id="toTop" aria-label="Go to top" class="border border-contrast fixed bottom-5 right-5 rounded-full p-2 bg-background2 hover:scale-105 hover:bg-background2/50"><UpIcon /></button>
 </Layout>
+
+<script>
+    const toTopButton = document.getElementById("toTop");
+    toTopButton?.addEventListener("click", () => {
+        window.scrollTo({top:0, behavior:"smooth"});
+    });
+</script>

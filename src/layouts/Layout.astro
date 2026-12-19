@@ -3,8 +3,9 @@ import '../styles/global.css';
 import { Font } from "astro:assets";
 import Header from '../components/Header.astro';
 import Sidebar from '../components/Sidebar.astro';
+import Infobar from "../components/Infobar.astro";
 import 'katex/dist/katex.min.css';
-const { title, slogan, filep, sidebarOpen = true } = Astro.props;
+const { title, tagline, filep, sidebarOpen = true, infobarOpen = false} = Astro.props;
 ---
 
 <!doctype html>
@@ -24,15 +25,15 @@ const { title, slogan, filep, sidebarOpen = true } = Astro.props;
 		<title>{title}</title>
 	</head>
 
-	<body class="b-background1 pt-2">
-		<div class="md:w-2/3 sm:w-full mx-auto">		
-			<Header slogan={slogan} filep={filep}/>
+	<body class="flex b-background1 pt-2">
+		<div class="md:w-2/3 sm:w-full mx-auto">
+			<Header tagline={tagline} filep={filep}/>
 
 			<div class="flex items-start mt-4">
 				<details open={sidebarOpen} class="group shrink-0">
 					<summary aria-label="Toggle sidebar" class="list-none cursor-pointer font-mono">
 						<span class="inline-block group-open:rotate-90 select-none" title="Tools">&gt;</span>
-						<span class="inline-block ml-2 text-1xl group-[&:not([open])]:hidden">Tools</span>
+						<span class="inline-block text-contrast/75 ml-2 text-1xl group-[&:not([open])]:hidden">Tools</span>
 					</summary>
 					<Sidebar />
 				</details>
@@ -42,6 +43,9 @@ const { title, slogan, filep, sidebarOpen = true } = Astro.props;
 			</div>
 			</div>
 
+		</div>
+		<div hidden={!infobarOpen}>
+			<Infobar />
 		</div>
 	</body>
 </html>

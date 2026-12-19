@@ -1,6 +1,6 @@
 ---
 import SearchIcon from '../components/SearchIcon.astro';
-const { slogan, filep } = Astro.props
+const { tagline, filep } = Astro.props
 ---
 
 <!-- Banner -->
@@ -17,7 +17,7 @@ const { slogan, filep } = Astro.props
 </div>
 
 <div class="flex items-center gap-2 border-y-2 border-accent py-1 font-mono">
-    <p class="text-accent/75 italic">{slogan}</p>
+    <p class="text-contrast/75 italic">{tagline}</p>
 
     <form class="ml-auto flex items-center bg-accent/75">
         <input type="search" placeholder="Search notes..." class="pl-1 outline-none"/>
