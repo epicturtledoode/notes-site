@@ -14,7 +14,7 @@ for ( const note of notes ) {
 }
 ---
 
-<Layout title=`Turtle's ${subject} Notes` tagline={tagline} filep=`${subject.toLowerCase()}Folder`>
+<Layout title=`Turtle's ${subject} Notes` tagline={tagline} section="notes" filep=`${subject.toLowerCase()}Folder`>
 {[...groups].map(([heading, items]) => (
     <details open class="py-3 border-b border-dashed first:pt-0 last:border-b-0">
         <summary>{heading}</summary>

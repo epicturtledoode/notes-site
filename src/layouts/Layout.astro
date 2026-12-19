@@ -5,7 +5,7 @@ import Header from '../components/Header.astro';
 import Sidebar from '../components/Sidebar.astro';
 import Infobar from "../components/Infobar.astro";
 import 'katex/dist/katex.min.css';
-const { title, tagline, filep, sidebarOpen = true, infobarOpen = false} = Astro.props;
+const { title, tagline, filep, section, sidebarOpen = true, infobarOpen = false} = Astro.props;
 ---
 
 <!doctype html>
@@ -27,7 +27,7 @@ const { title, tagline, filep, sidebarOpen = true, infobarOpen = false} = Astro.
 
 	<body class="flex b-background1 pt-2">
 		<div class="md:w-2/3 sm:w-full mx-auto">
-			<Header tagline={tagline} filep={filep}/>
+			<Header tagline={tagline} filep={filep} section={section}/>
 
 			<div class="flex items-start mt-4">
 				<details open={sidebarOpen} class="group shrink-0">

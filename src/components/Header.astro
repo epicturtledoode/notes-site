@@ -1,6 +1,6 @@
 ---
 import SearchIcon from '../components/SearchIcon.astro';
-const { tagline, filep } = Astro.props
+const { tagline, filep, section } = Astro.props
 ---
 
 <!-- Banner -->
@@ -8,11 +8,11 @@ const { tagline, filep } = Astro.props
 
 <div class="flex items-center">
 <h1 class="text-2xl my-1">
-    Turtle's Notes
+    Turtle's {section}
 </h1>
 <p class="ml-auto font-mono">
     <a href={`/${filep}`}>{filep} </a>
-    <a href="/">/ home</a>
+    <a href={section.replaceAll(' ', '')}>/ {section.replaceAll(' ', '').toLowerCase()} </a>
 </p>
 </div>
 
@@ -20,7 +20,7 @@ const { tagline, filep } = Astro.props
     <p class="text-contrast/75 italic">{tagline}</p>
 
     <form class="ml-auto flex items-center bg-accent/75">
-        <input type="search" placeholder="Search notes..." class="pl-1 outline-none"/>
+        <input type="search" placeholder=`Search ${section}...` class="pl-1 outline-none"/>
 
         <button class="" type="submit" aria-label="Search enter">
             <SearchIcon/>

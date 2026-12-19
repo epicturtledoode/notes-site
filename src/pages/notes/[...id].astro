@@ -12,7 +12,7 @@ const { note } = Astro.props;
 const { Content } = await render(note);
 ---
 
-<Layout title={note.data.title} tagline={note.data.title} sidebarOpen={false} filep=`${note.data.subject}Folder` infobarOpen={true}>
+<Layout title={note.data.title} tagline={note.data.title} section="notes" sidebarOpen={false} filep=`${note.data.subject}Folder` infobarOpen={true}>
     <div class="note-content">
     <Content />
     </div>
