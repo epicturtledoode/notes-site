@@ -1,7 +1,15 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Card from '../components/Card.astro';
 ---
 
 <Layout title="Turtle's Media Log" tagline="Reviews of books, movies, and video games" section="media log">
-
+    <details>
+        <summary aria-label="Toggle sidebar" class=" cursor-pointer font-mono items-center">
+            <span class="inline-block text-contrast/75 ml-2 text-2xl group-[&:not([open])]:hidden">Books</span>
+        </summary>
+        <Card title="la title"/>
+    </details>
+    <h1>Movies</h1>
+    <h1>Video Games</h1>
 </Layout>

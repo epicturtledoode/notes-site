@@ -17,12 +17,12 @@ const { tagline, filep, section } = Astro.props
 </div>
 
 <div class="flex items-center gap-2 border-y-2 border-accent py-1 font-mono">
-    <p class="text-contrast/75 italic">{tagline}</p>
+    <p class="text-contrast/75 italic flex">{tagline}</p>
 
     <form class="ml-auto flex items-center bg-accent/75">
-        <input type="search" placeholder=`Search ${section}...` class="pl-1 outline-none"/>
+        <input type="search" placeholder=`Search ${section}...` class="w-[21ch] pl-1 outline-none "/>
 
-        <button class="" type="submit" aria-label="Search enter">
+        <button type="submit" aria-label="Search enter">
             <SearchIcon/>
         </button>
     </form>
