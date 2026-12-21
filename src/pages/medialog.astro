@@ -1,6 +1,11 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Card from '../components/Card.astro';
+
+import { Image } from 'astro:assets';
+import hollywoodEndingImage from '../assets/images/hollywood-ending.avif';
+import grandBudapestHotelImage from '../assets/images/grand-budapest-hotel.jpeg';
+
 ---
 
 <Layout title="Turtle's Media Log" tagline="Reviews of books, movies, and video games" section="media log">
@@ -17,7 +22,11 @@ import Card from '../components/Card.astro';
             </span>
             
         </summary>
-            <span class="grid grid-cols-4">temp</span>
+        <div class="grid grid-cols-4 gap-2 py">
+            <button type="button">
+                <Image src={hollywoodEndingImage} alt="Hollywood Ending" class="col-span-1 aspect-2/3 hover:border-2 border border-accent"/>
+            </button>
+        </div>
     </details>
 
     <details class="group" open>
@@ -33,7 +42,9 @@ import Card from '../components/Card.astro';
             </span>
             
         </summary>
-            <span class="grid grid-cols-4">temp</span>
+        <div class="grid grid-cols-4 gap-2 py">
+            <Image src={grandBudapestHotelImage} alt="Grand Budapest Hotel" class="col-span-1 aspect-2/3 hover:border-2 border border-accent"/>
+        </div>
     </details>
 
     <details class="group" open>
@@ -49,6 +60,7 @@ import Card from '../components/Card.astro';
             </span>
             
         </summary>
-            <span class="grid grid-cols-4">temp</span>
+        <div class="grid grid-cols-4 gap-2 py">
+        </div>
     </details>
 </Layout>
