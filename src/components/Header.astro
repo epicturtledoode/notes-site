@@ -11,8 +11,8 @@ const { tagline, filep, section } = Astro.props
     Turtle's {section}
 </h1>
 <p class="ml-auto font-mono">
-    <a href={`/${filep}`}>{filep} </a>
-    <a href={section.replaceAll(' ', '')}>/ {section.replaceAll(' ', '').toLowerCase()} </a>
+    <a href={`${filep}`}>{filep} </a>
+    <a href={section.replaceAll(' ', '')}> / {section.replaceAll(' ', '').toLowerCase()} </a>
 </p>
 </div>
 

@@ -30,10 +30,10 @@ const { title, tagline, filep, section, sidebarOpen = true, infobarOpen = false}
 		<div class="col-span-1 md:col-span-4">
 			<Header tagline={tagline} filep={filep} section={section}/>
 
-			<div class="flex items-start mt-4">
-				<details open={sidebarOpen} class="group shrink-0">
+			<div class="flex items-start mt-4 ">
+				<details open={sidebarOpen} class="group shrink-0 ">
 					<summary aria-label="Toggle sidebar" class="list-none cursor-pointer font-mono">
-						<span class="inline-block group-open:rotate-90 select-none" title="Tools">&gt;</span>
+						<span class="inline-block transition-all group-open:rotate-90 select-none" title="Tools">&gt;</span>
 						<span class="inline-block text-contrast/75 ml-2 text-1xl group-[&:not([open])]:hidden">Tools</span>
 					</summary>
 					<Sidebar />
@@ -47,7 +47,7 @@ const { title, tagline, filep, section, sidebarOpen = true, infobarOpen = false}
 		</div>
 		<details hidden={!infobarOpen} class="col-span-1 mx-2 group">
 			<summary aria-label="Toggle glossary" class="list-none cursor-pointer font-mono">
-				<span class="inline-block group-open:rotate-90 select-none" title="Tools">&gt;</span>
+				<span class="inline-block transition-all group-open:rotate-90 select-none" title="Tools">&gt;</span>
 				<span class="inline-block text-contrast/75 ml-2 text-1xl group-[&:not([open])]:hidden">Glossary</span>
 			</summary>
 			<Infobar />

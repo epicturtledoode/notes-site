@@ -4,12 +4,51 @@ import Card from '../components/Card.astro';
 ---
 
 <Layout title="Turtle's Media Log" tagline="Reviews of books, movies, and video games" section="media log">
-    <details>
-        <summary aria-label="Toggle sidebar" class=" cursor-pointer font-mono items-center">
-            <span class="inline-block text-contrast/75 ml-2 text-2xl group-[&:not([open])]:hidden">Books</span>
+    <details class="group" open>
+        <summary aria-label="Open books" class="list-none cursor-pointer pb-1 bg-background1/30 flex items-center gap-2">
+            <span class="inline-block font-bold text-2xl">Books</span>
+            <span class="inline-block text-accent transition-all select-none" title="Tools">
+                <span>[ </span>
+                <span class="inline-grid text-center w-2 text-contrast">
+                    <span class="hidden group-open:inline">-</span>
+                    <span class="inline group-open:hidden">+</span>
+                </span>
+                <span> ]</span>
+            </span>
+            
         </summary>
-        <Card title="la title"/>
+            <span class="grid grid-cols-4">temp</span>
     </details>
-    <h1>Movies</h1>
-    <h1>Video Games</h1>
+
+    <details class="group" open>
+        <summary aria-label="Open books" class="list-none cursor-pointer pb-1 bg-background1/30 flex items-center gap-2">
+            <span class="inline-block font-bold text-2xl">Movies</span>
+            <span class="inline-block text-accent transition-all select-none" title="Tools">
+                <span>[ </span>
+                <span class="inline-grid text-center w-2 text-contrast">
+                    <span class="hidden group-open:inline">-</span>
+                    <span class="inline group-open:hidden">+</span>
+                </span>
+                <span> ]</span>
+            </span>
+            
+        </summary>
+            <span class="grid grid-cols-4">temp</span>
+    </details>
+
+    <details class="group" open>
+        <summary aria-label="Open books" class="list-none cursor-pointer pb-1 bg-background1/30 flex items-center gap-2">
+            <span class="inline-block font-bold text-2xl">Video Games</span>
+            <span class="inline-block text-accent transition-all select-none" title="Tools">
+                <span>[ </span>
+                <span class="inline-grid text-center w-2 text-contrast">
+                    <span class="hidden group-open:inline">-</span>
+                    <span class="inline group-open:hidden">+</span>
+                </span>
+                <span> ]</span>
+            </span>
+            
+        </summary>
+            <span class="grid grid-cols-4">temp</span>
+    </details>
 </Layout>
