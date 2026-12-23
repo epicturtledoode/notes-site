@@ -1,14 +1,15 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Card from '../components/Card.astro';
+import Review from '../components/Review.astro';
 
-import { Image } from 'astro:assets';
+
 import hollywoodEndingImage from '../assets/images/hollywood-ending.avif';
 import grandBudapestHotelImage from '../assets/images/grand-budapest-hotel.jpeg';
 
 ---
 
 <Layout title="Turtle's Media Log" tagline="Reviews of books, movies, and video games" section="media log">
+
     <details class="group" open>
         <summary aria-label="Open books" class="list-none cursor-pointer pb-1 bg-background1/30 flex items-center gap-2">
             <span class="inline-block font-bold text-2xl">Books</span>
@@ -20,12 +21,10 @@ import grandBudapestHotelImage from '../assets/images/grand-budapest-hotel.jpeg'
                 </span>
                 <span> ]</span>
             </span>
-            
         </summary>
+
         <div class="grid grid-cols-4 gap-2 py">
-            <button type="button">
-                <Image src={hollywoodEndingImage} alt="Hollywood Ending" class="col-span-1 aspect-2/3 hover:border-2 border border-accent"/>
-            </button>
+            <Review title="hollywood-ending" />
         </div>
     </details>
 
@@ -43,7 +42,6 @@ import grandBudapestHotelImage from '../assets/images/grand-budapest-hotel.jpeg'
             
         </summary>
         <div class="grid grid-cols-4 gap-2 py">
-            <Image src={grandBudapestHotelImage} alt="Grand Budapest Hotel" class="col-span-1 aspect-2/3 hover:border-2 border border-accent"/>
         </div>
     </details>
 
@@ -63,4 +61,6 @@ import grandBudapestHotelImage from '../assets/images/grand-budapest-hotel.jpeg'
         <div class="grid grid-cols-4 gap-2 py">
         </div>
     </details>
+
+
 </Layout>

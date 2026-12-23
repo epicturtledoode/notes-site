@@ -12,4 +12,12 @@ const notes = defineCollection({
      })
 });
 
-export const collections = { notes };
+const reviews = defineCollection({
+    loader: glob({ base: "./src/content/reviews", pattern: "**/*.md"}),
+    schema: ({ image }) =>
+        z.object({
+            title: z.string(),
+            poster: image(),
+        }),
+});
+export const collections = { notes, reviews };

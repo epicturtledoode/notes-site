@@ -9,6 +9,10 @@ html, body {
     
 }
 
+::selection {
+    background-color: var(--accent);
+}
+
 @theme inline{
     --color-purple: #5748B5;
     --color-black: #121212;

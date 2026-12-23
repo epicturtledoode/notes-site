@@ -1,0 +1,27 @@
+---
+import { Image } from 'astro:assets';
+import { getEntry, render } from 'astro:content';
+
+interface Props {title: string};
+
+const review = await getEntry('reviews', Astro.props.title);
+if (!review) throw new Error(Astro.props.title)
+
+const { title, poster } = review.data;
+const { Content } = await render(review)
+const id = `review-${review.id}`;
+---
+
+<button type="button" command="show-modal" commandfor={id}>
+    <Image src={poster} alt={`Review of' ${title}`} class="col-span-1 aspect-2/3 hover:border-2 border border-accent"/>
+</button>
+
+<dialog id={id} closedby="any" class="m-auto w-2/3 p-4 h-1/2">
+    <div class="border border-accent flex justify-between">
+        <p>{title}</p>
+        <button type="button" command="close" commandfor={id} class="bg-accent cursor-pointer">[x]</button>
+    </div>
+    <div class="overflow-y-auto wrap-break-word">
+        <Content />
+    </div>
+</dialog>
