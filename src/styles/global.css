@@ -11,6 +11,7 @@ html, body {
 
 ::selection {
     background-color: var(--accent);
+    color: var(--color-contrast)
 }
 
 @theme inline{

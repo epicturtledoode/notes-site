@@ -1,11 +1,11 @@
 ---
 import '../styles/global.css';
 import { Font } from "astro:assets";
-import Header from '../components/Header.astro';
 import Sidebar from '../components/Sidebar.astro';
 import Infobar from "../components/Infobar.astro";
 import 'katex/dist/katex.min.css';
-const { title, tagline, filep, section, sidebarOpen = true, infobarOpen = false} = Astro.props;
+import SearchIcon from '../components/SearchIcon.astro';
+const { title, tagline, filep, section, sidebarOpen = true, infobarOpen = false, searchBar = true} = Astro.props;
 ---
 
 <!doctype html>
@@ -28,7 +28,31 @@ const { title, tagline, filep, section, sidebarOpen = true, infobarOpen = false}
 	<body class="grid grid-cols-1 md:grid-cols-6 p-2">
 		<div class="hidden md:block md:col-span-1"></div>
 		<div class="col-span-1 md:col-span-4">
-			<Header tagline={tagline} filep={filep} section={section}/>
+			<!-- Header -->
+
+			<img src="/src/assets/banner.png" alt="Banner" class="w-full h-20 bg-background2 border border-accent">
+
+			<div class="flex items-center">
+			<h1 class="text-2xl my-1">
+				Turtle's {section}
+			</h1>
+			<p class="ml-auto font-mono">
+				<a href={`${filep}`}>{filep} </a>
+				<a href={section.replaceAll(' ', '')}> / {section.replaceAll(' ', '').toLowerCase()} </a>
+			</p>
+			</div>
+
+			<div class="flex items-center gap-2 border-y-2 border-accent py-1 font-mono">
+				<p class="text-contrast/75 italic flex">{tagline}</p>
+
+				<form hidden={!searchBar} class="ml-auto flex items-center bg-accent/75">
+					<input type="search" placeholder=`Search ${section}...` class="w-[21ch] pl-1 outline-none "/>
+
+					<button type="submit" aria-label="Search enter">
+						<SearchIcon/>
+					</button>
+				</form>
+			</div>
 
 			<div class="flex items-start mt-4 ">
 				<details open={sidebarOpen} class="group shrink-0 ">
@@ -39,9 +63,9 @@ const { title, tagline, filep, section, sidebarOpen = true, infobarOpen = false}
 					<Sidebar />
 				</details>
 			
-			<div class="ml-2 p-3 bg-background2 rounded flex-1 min-w-0">
-				<slot />
-			</div>
+				<div class="ml-2 p-3 bg-background2 border border-accent rounded flex-1 min-w-0">
+					<slot />
+				</div>
 			</div>
 
 		</div>
