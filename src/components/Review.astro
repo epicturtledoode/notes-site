@@ -13,13 +13,17 @@ const id = `review-${review.id}`;
 ---
 
 <button type="button" command="show-modal" commandfor={id}>
-    <Image src={poster} alt={`Review of' ${title}`} class="col-span-1 aspect-2/3 hover:border-2 border border-accent"/>
+    <Image src={poster} alt={`Review of' ${title}`} class="cursor-pointer col-span-1 aspect-2/3 hover:border-2 border border-accent"/>
 </button>
 
-<dialog id={id} closedby="any" class="m-auto w-2/3 p-4 h-1/2">
-    <div class="border border-accent flex justify-between">
+<dialog id={id} closedby="any" class="m-auto w-2/3 p-4 h-1/2 bg-background1 border border-contrast text-contrast">
+    <div class="border border-accent flex items-center p-1 font-mono">
         <p>{title}</p>
-        <button type="button" command="close" commandfor={id} class="bg-accent cursor-pointer">[x]</button>
+        <div class="-skew-x-12 pl-4">
+            <span class="bg-contrast text-background1">Rating</span>
+            <span class="bg-accent">Date</span>
+        </div>
+        <button type="button" command="close" commandfor={id} class="bg-accent cursor-pointer ml-auto">[x]</button>
     </div>
     <div class="overflow-y-auto wrap-break-word">
         <Content />
