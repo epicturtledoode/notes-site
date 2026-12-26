@@ -17,7 +17,7 @@ for ( const note of notes ) {
 <Layout title=`Turtle's ${subject} Notes` tagline={tagline} section="notes" filep=`${subject.toLowerCase()}Folder`>
 {[...groups].map(([heading, items]) => (
     <details open class="py-3 border-b border-dashed first:pt-0 last:border-b-0">
-        <summary>{heading}</summary>
+        <summary class="font-mono font-bold">{heading}</summary>
         <div class="border-l border-contrast/50 pl-2 ml-1">
             <ul>
                 {items.map((note) => (

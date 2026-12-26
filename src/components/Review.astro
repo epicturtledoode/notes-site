@@ -2,7 +2,8 @@
 import { Image } from 'astro:assets';
 import { getEntry, render } from 'astro:content';
 
-interface Props {title: string};
+interface Props {title: string; date:string; rating:string};
+const { date, rating } = Astro.props;
 
 const review = await getEntry('reviews', Astro.props.title);
 if (!review) throw new Error(Astro.props.title)
@@ -12,16 +13,16 @@ const { Content } = await render(review)
 const id = `review-${review.id}`;
 ---
 
-<button type="button" command="show-modal" commandfor={id}>
-    <Image src={poster} alt={`Review of' ${title}`} class="cursor-pointer col-span-1 aspect-2/3 hover:border-2 border border-accent"/>
+<button type="button" aria-label="Show review" command="show-modal" commandfor={id}>
+    <Image src={poster} alt={`Review of' ${title}`} width=400 class="cursor-pointer col-span-1 aspect-2/3 hover:border-2 border border-accent"/>
 </button>
 
 <dialog id={id} closedby="any" class="m-auto w-2/3 p-4 h-1/2 bg-background1 border border-contrast text-contrast">
     <div class="border border-accent flex items-center p-1 font-mono">
-        <p>{title}</p>
-        <div class="-skew-x-12 pl-4">
-            <span class="bg-contrast text-background1">Rating</span>
-            <span class="bg-accent">Date</span>
+        <p class="bg-accent text-contrast">{title}</p>
+        <div class="flex gap-2 -skew-x-12 mx-4">
+            <span class="bg-contrast text-background1 px-1">{rating}/5</span>
+            <span class="bg-accent px-1">{date}</span>
         </div>
         <button type="button" command="close" commandfor={id} class="bg-accent cursor-pointer ml-auto">[x]</button>
     </div>

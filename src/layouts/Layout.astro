@@ -4,8 +4,8 @@ import { Font } from "astro:assets";
 import Sidebar from '../components/Sidebar.astro';
 import Infobar from "../components/Infobar.astro";
 import 'katex/dist/katex.min.css';
-import SearchIcon from '../components/SearchIcon.astro';
-const { title, tagline, filep, section, sidebarOpen = true, infobarOpen = false, searchBar = true} = Astro.props;
+import SearchBar from '../components/SearchBar.astro';
+const { title, tagline, filep, section, sidebarOpen = true, infobarOpen = false, search = true} = Astro.props;
 ---
 
 <!doctype html>
@@ -44,14 +44,7 @@ const { title, tagline, filep, section, sidebarOpen = true, infobarOpen = false,
 
 			<div class="flex items-center gap-2 border-y-2 border-accent py-1 font-mono">
 				<p class="text-contrast/75 italic flex">{tagline}</p>
-
-				<form hidden={!searchBar} class="ml-auto flex items-center bg-accent/75">
-					<input type="search" placeholder=`Search ${section}...` class="w-[21ch] pl-1 outline-none "/>
-
-					<button type="submit" aria-label="Search enter">
-						<SearchIcon/>
-					</button>
-				</form>
+				<SearchBar hidden={!search}/>
 			</div>
 
 			<div class="flex items-start mt-4 ">
