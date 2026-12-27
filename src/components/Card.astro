@@ -1,13 +1,13 @@
 ---
-const { title } = Astro.props
+const { title, link, tag } = Astro.props
 ---
 
-<div class="grid grid-rows-2 border border-background1">
-    <div class="row-span-1 flex bg-background1/50 items-center">
-        <div class="p-2 border-b border-accent text-accent text-nowrap">{title}</div>
-        <div class="border-accent border p-2 rounded-tl-2xl w-full">d</div>
+<div class="flex flex-col border border-contrast">
+    <div class="flex bg-background1/50 items-center p-2 gap-2">
+        <div class="border-b border-accent text-accent text-nowrap hover:font-bold"><a href={link}>{title}</a></div>
+        <div class="border-accent border px-1 -skew-x-12 w-full">{tag}</div>
     </div>
-    <div class="row-span-1 bg-background1">
-
+    <div class="bg-background1 p-2 flex flex-row gap-2">
+        <slot />
     </div>
 </div>
