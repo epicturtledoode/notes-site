@@ -5,7 +5,7 @@ import Sidebar from '../components/Sidebar.astro';
 import Infobar from "../components/Infobar.astro";
 import 'katex/dist/katex.min.css';
 import SearchBar from '../components/SearchBar.astro';
-const { title, tagline, filep, section, sidebarOpen = true, infobarOpen = false, search = true} = Astro.props;
+const { title, tagline, filep='', section, sidebarOpen = true, infobarOpen = false, search = true} = Astro.props;
 ---
 
 <!doctype html>
@@ -22,7 +22,7 @@ const { title, tagline, filep, section, sidebarOpen = true, infobarOpen = false,
 			const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
 			document.documentElement.dataset.theme = theme ?? (prefersDark ? "dark":"light");
 		</script>
-		<title>{title}</title>
+		<title>{section} | epicturtledude</title>
 	</head>
 
 	<body class="grid grid-cols-1 md:grid-cols-6 p-2">
@@ -34,10 +34,10 @@ const { title, tagline, filep, section, sidebarOpen = true, infobarOpen = false,
 
 			<div class="flex items-center">
 			<h1 class="text-2xl my-1">
-				Turtle's {section}
+				{title}
 			</h1>
 			<p class="ml-auto font-mono">
-				<a href={`${filep}`}>{filep} </a>
+				<a href={filep}>{filep.replaceAll('.', '').replaceAll('/', '')} </a>
 				<a href={section.replaceAll(' ', '')}> / {section.replaceAll(' ', '').toLowerCase()} </a>
 			</p>
 			</div>
