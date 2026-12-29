@@ -29,7 +29,10 @@ There are two main parts to breathing.
 
 > Extension:
 > Hypoxia is the medical term for patients who are experiencing a decrease in oxygen. Symptoms include headache, hyperventilation, muscular impairment, and impairment of consciousness. *What is happening in the body during hypoxia that causes the symptoms?*
-> Answer: <button class="answer"> impairment of consciousness &headaches-not expelling enough CO2 muscular impairment: lack of ATP hyperventilation: body trying to get more oxygen </button>
+>
+> - Impairment of consciousness & headaches: <button class="answer">Not expelling enough CO2</button>
+> - Hyperventilation: <button class="answer">Body trying to get more oxygen</button>
+> - Muscular impairment: <button class="answer">Lack of ATP</button>
 
 
 ### Structure 

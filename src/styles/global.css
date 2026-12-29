@@ -93,7 +93,7 @@ h1 {
     }
 
     img {
-        @apply items-center border border-accent;
+        @apply mx-auto block border border-accent;
     }
 
     .link {

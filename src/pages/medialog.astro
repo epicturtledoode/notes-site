@@ -63,5 +63,25 @@ import Review from '../components/Review.astro';
         </div>
     </details>
 
+    <details class="group" open>
+        <summary aria-label="Open books" class="list-none cursor-pointer pb-1 bg-background1/30 flex items-center gap-2">
+            <span class="inline-block font-bold text-2xl">Favorites!</span>
+            <span class="inline-block text-accent transition-all select-none" title="Tools">
+                <span>[ </span>
+                <span class="inline-grid text-center w-2 text-contrast">
+                    <span class="hidden group-open:inline">-</span>
+                    <span class="inline group-open:hidden">+</span>
+                </span>
+                <span> ]</span>
+            </span>
+            
+        </summary>
+        <div class="grid grid-cols-4 gap-2 py">
+            <!-- <Review title="My Friends By Fredrik Backman" date="Book" rating="5"/>
+            <Review title="AOPS Vol 1 by Richard Rusczyk" date="Book" rating="5"/> -->
+            <Review title="dead-poets-society" date="Movie" rating="5"/>
+        </div>
+    </details>
+
 
 </Layout>
