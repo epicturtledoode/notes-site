@@ -38,7 +38,7 @@ const { title, tagline, filep='', section, sidebarOpen = true, infobarOpen = fal
 			</h1>
 			<p class="ml-auto font-mono">
 				<a href={filep}>{filep.replaceAll('.', '').replaceAll('/', '')} </a>
-				<a href={section.replaceAll(' ', '')}> / {section.replaceAll(' ', '').toLowerCase()} </a>
+				<a href={section === "Home" ? "/": `/${section.replaceAll(' ', '').toLowerCase()}`}> / {section.replaceAll(' ', '').toLowerCase()} </a>
 			</p>
 			</div>
 

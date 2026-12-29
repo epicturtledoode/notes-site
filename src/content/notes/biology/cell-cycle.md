@@ -1,5 +1,5 @@
 ---
-title: The Cell Cycle - Interphase, Mitosis, Cytokinesis 
+title: Interphase, Mitosis, Cytokinesis 
 heading: Cells (Gr 10)
 order: 2
 subject: biology
